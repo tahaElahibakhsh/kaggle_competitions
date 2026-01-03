@@ -1,0 +1,7 @@
+#catboost shits
+catboost_info/
+
+# data(this shit was too large)
+train.csv
+test.csv
+sample_submission.csv
